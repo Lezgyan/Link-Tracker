@@ -1,0 +1,27 @@
+### Project ##
+!**/src/main/**
+!**/src/test/**
+
+### Maven ###
+!.mvn/wrapper/maven-wrapper.jar
+target/
+.flattened-pom.xml
+dependency-reduced-pom.xml
+
+### IntelliJ IDEA ###
+!.idea/codeStyles/Project.xml
+!.idea/jsonSchemas.xml
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### log files ###
+*.log
+hs_err_pid*
+
+### TOKEN_BOT
+config.properties
+
+### мой локальный файлик с доработками
+FEATURES.md
